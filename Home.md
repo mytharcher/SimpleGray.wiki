@@ -13,3 +13,4 @@
 * [笔记本](http://kenchowcn.info/)
 * [13key](http://13key.info/)
 * [铃儿响叮当](http://binli.github.com/)
+* [兰林的博客](http://lanlin.github.com/)
