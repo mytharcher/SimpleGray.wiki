@@ -12,4 +12,4 @@
 * [13key](http://13key.info/)
 * [铃儿响叮当](http://binli.github.com/)
 * [兰林的博客](http://lanlin.github.com/)
-* [跃跃]（http://sjy.github.com/）
+* [跃跃](http://sjy.github.com/)
