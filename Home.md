@@ -9,3 +9,4 @@
 * [铃儿响叮当](http://binli.github.com/)
 * [兰林的博客](http://lanlin.github.com/)
 * [castomer](http://www.castomer.info/)
+* [Afred](http://afredlyj.github.io/)
