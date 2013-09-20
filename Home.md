@@ -4,7 +4,7 @@
 * [nomospace](http://nomospace.github.com/)
 * [codeserf](http://believe3301.github.com/)
 * [闲敲棋子](http://dylanvivi.github.com/)
-* [Yan Hua's 365 Days](http://yanhua365.org/)
+* [Yan Hua's 365 Days](http://yanhua365.github.com/)
 * [笔记本](http://kenchowcn.info/)
 * [铃儿响叮当](http://binli.github.com/)
 * [兰林的博客](http://lanlin.github.com/)
