@@ -1,4 +1,4 @@
-## 基于此主题的站点
+## 曾经基于此主题的站点 ##
 
 * [闭门造轮子](http://mytharcher.github.com) （主题作者）
 * [nomospace](http://nomospace.github.com/)
