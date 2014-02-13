@@ -11,3 +11,4 @@
 * [castomer](http://www.castomer.info/)
 * [Afred](http://afredlyj.github.io/)
 * [凡布音](http://fanb.in/)
+* [Nayuki's Archive](http://blog.nayuki.info)
