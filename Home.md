@@ -14,3 +14,6 @@
 * [Nayuki's Archive](http://blog.nayuki.info)
 * [Jxcc](http://jxcc.info/)
 * [R0CKSTAR Over China](http://yeahdongcn.github.io/)
+* [ABLEGAO:生命不息，折腾不止。](http://ablegao.me/)
+* [Jin Xin's Blog](http://jinxin.info/)
+* [Afred's Blog](http://afredlyj.github.io/)
