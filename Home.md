@@ -1,6 +1,6 @@
 ## 曾经基于此主题的站点 ##
 
-* [闭门造轮子](http://mytharcher.github.com) （主题作者）
+* [闭门造轮子](http://yanjunyi.com/blog/) （主题作者）
 * [nomospace](http://nomospace.github.com/)
 * [codeserf](http://believe3301.github.com/)
 * [闲敲棋子](http://dylanvivi.github.com/)
