@@ -17,3 +17,7 @@
 * [ABLEGAO:生命不息，折腾不止。](http://ablegao.me/)
 * [Jin Xin's Blog](http://jinxin.info/)
 * [Afred's Blog](http://afredlyj.github.io/)
+* [微笑的世界](http://wmz.hgzp.com/)
+* [honinbou](http://www.iguowei.com/)
+* [惊羽九天](http://blog.toraleap.com/)
+* [阿曹的曹](http://cxlcym.github.io/)
