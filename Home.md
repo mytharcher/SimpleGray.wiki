@@ -24,3 +24,4 @@
 * [volet的小窝](http://linyunz.github.io)
 * [云子的主页](http://www.dukeyunz.com/)
 * [Random](http://ljwsummer.github.io/)
+* [每天都要前进一小步](http://wangdw2007.github.io/)
