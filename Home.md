@@ -9,7 +9,6 @@
 * [铃儿响叮当](http://binli.github.com/)
 * [兰林的博客](http://lanlin.github.com/)
 * [castomer](http://www.castomer.info/)
-* [Afred](http://afredlyj.github.io/)
 * [凡布音](http://fanb.in/)
 * [Nayuki's Archive](http://blog.nayuki.info)
 * [Jxcc](http://jxcc.info/)
