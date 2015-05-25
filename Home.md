@@ -28,3 +28,4 @@
 * [i4TV](http://www.i4tv.org/)
 * [albin](http://liaobin312716.github.io)
 * [代码熊-TedCoder](http://tedcoder.com/)
+* [爱丸工作室](http://jiayouxjh.github.io/)
