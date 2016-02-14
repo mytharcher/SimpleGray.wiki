@@ -31,3 +31,4 @@
 * [爱丸工作室](http://jiayouxjh.github.io/)
 * [Victor´s Blog](http://www.sowoo.cc/)
 * [I am a coder](http://www.iamacoder.net)
+* [LeoGray's White Paper](http://leogray.net/)
