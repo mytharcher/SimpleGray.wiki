@@ -33,3 +33,4 @@
 * [I am a coder](http://www.iamacoder.net)
 * [LeoGray's White Paper](http://leogray.net/)
 * [slucx的博客](http://blog.slucx.top/)
+* [Do-Chieh's blog](http://do-chieh.github.io/)
