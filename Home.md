@@ -35,3 +35,4 @@
 * [slucx的博客](http://blog.slucx.top/)
 * [Do-Chieh's blog](http://do-chieh.github.io/)
 * [StillNoon](http://stillnoon.com/)
+* [深夜两点](http://deepnighttwo.github.io/)
